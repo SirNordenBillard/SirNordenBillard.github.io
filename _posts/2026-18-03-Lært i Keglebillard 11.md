@@ -33,7 +33,7 @@ Lad os kort gennemgå mit eksempel på illustrationen, som også er det, der bli
 {% include embed/youtube.html id='5l__wnW80bg' %}
 {: .mt-4 }
 
-Mobil-venlig version kan findes ved at [TRYKKE HER](https://www.youtube.com/shorts/5l__wnW80bg)
+📱 [Mobilvenlig version](https://www.youtube.com/shorts/5l__wnW80bg) · 📹 [Stødet set fra min synsvinkel](https://www.youtube.com/watch?v=rSAjvm62ulE&t=57s)
 
 ---
 

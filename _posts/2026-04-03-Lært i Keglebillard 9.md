@@ -40,7 +40,7 @@ Lad os kort gennemgå mit eksempel på illustrationen. Der passer det med, at hv
 {% include embed/youtube.html id='XZoNGCR-DJ8' %}
 {: .mt-4 }
 
-Mobil-venlig version kan findes ved at [TRYKKE HER](https://www.youtube.com/shorts/XZoNGCR-DJ8)
+📱 [Mobilvenlig version](https://www.youtube.com/shorts/XZoNGCR-DJ8) · 📹 [Stødet set fra min synsvinkel](https://www.youtube.com/watch?v=rSAjvm62ulE&t=8s)
 
 ---
 

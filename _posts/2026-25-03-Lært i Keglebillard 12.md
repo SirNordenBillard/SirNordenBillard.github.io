@@ -31,7 +31,7 @@ Hvordan gøres det så? Det er faktisk relativt simpelt: Man finder den linje, m
 {% include embed/youtube.html id='_eW52rO7jrY' %}
 {: .mt-4 }
 
-Mobil-venlig version kan findes ved at [TRYKKE HER](https://www.youtube.com/shorts/_eW52rO7jrY)
+📱 [Mobilvenlig version](https://www.youtube.com/shorts/_eW52rO7jrY) · 📹 [Stødet set fra min synsvinkel](https://www.youtube.com/watch?v=rSAjvm62ulE&t=84s)
 
 ---
 

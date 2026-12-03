@@ -33,7 +33,7 @@ Som altid skal vi gennemgå eksemplet fra videoen, som også er afbilledet på i
 {% include embed/youtube.html id='z2WZNSW2PHE' %}
 {: .mt-4 }
 
-Mobil-venlig version kan findes ved at [TRYKKE HER](https://www.youtube.com/shorts/z2WZNSW2PHE)
+📱 [Mobilvenlig version](https://www.youtube.com/shorts/z2WZNSW2PHE) · 📹 [Stødet set fra min synsvinkel](https://www.youtube.com/watch?v=rSAjvm62ulE&t=196s)
 
 ---
 

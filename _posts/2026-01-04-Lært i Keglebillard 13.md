@@ -31,7 +31,7 @@ Svaret er faktisk ganske simpelt: Vi kan lade den hvide "stejle" tilbage! Nu tæ
 {% include embed/youtube.html id='jUtgh41f3sg' %}
 {: .mt-4 }
 
-Mobil-venlig version kan findes ved at [TRYKKE HER](https://www.youtube.com/shorts/jUtgh41f3sg)
+📱 [Mobilvenlig version](https://www.youtube.com/shorts/jUtgh41f3sg) · 📹 [Stødet set fra min synsvinkel](https://www.youtube.com/watch?v=rSAjvm62ulE&t=114s)
 
 ---
 

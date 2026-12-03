@@ -35,7 +35,7 @@ Lad os tage eksemplet fra illustrationen og videoen: Her ser vi, at hvid ligger 
 {% include embed/youtube.html id='jT9QwBndKQc' %}
 {: .mt-4 }
 
-Mobil-venlig version kan findes ved at [TRYKKE HER](https://www.youtube.com/shorts/jT9QwBndKQc)
+📱 [Mobilvenlig version](https://www.youtube.com/shorts/jT9QwBndKQc) · 📹 [Stødet set fra min synsvinkel](https://www.youtube.com/watch?v=rSAjvm62ulE&t=33s)
 
 ---
 

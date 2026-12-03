@@ -31,7 +31,7 @@ Lad os gennemgå eksemplet fra illustrationen, som også er det, der spilles i v
 {% include embed/youtube.html id='TnT0kc1KqrU' %}
 {: .mt-4 }
 
-Mobil-venlig version kan findes ved at [TRYKKE HER](https://www.youtube.com/shorts/TnT0kc1KqrU)
+📱 [Mobilvenlig version](https://www.youtube.com/shorts/TnT0kc1KqrU) · 📹 [Stødet set fra min synsvinkel](https://www.youtube.com/watch?v=rSAjvm62ulE&t=168s)
 
 ---
 

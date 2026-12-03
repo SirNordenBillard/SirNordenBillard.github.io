@@ -31,7 +31,7 @@ Når man spiller en n.-gangs spids, er der kun få ting, man skal fokusere på: 
 {% include embed/youtube.html id='iKYtgffVAC4' %}
 {: .mt-4 }
 
-Mobil-venlig version kan findes ved at [TRYKKE HER](https://www.youtube.com/shorts/iKYtgffVAC4)
+📱 [Mobilvenlig version](https://www.youtube.com/shorts/iKYtgffVAC4) · 📹 [Stødet set fra min synsvinkel](https://www.youtube.com/watch?v=rSAjvm62ulE&t=140s)
 
 ---
 
