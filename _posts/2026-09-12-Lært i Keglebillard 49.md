@@ -1,6 +1,6 @@
 ---
 title: "Lært i Keglebillard #49"
-date: 2026-12-09 18:30:00 +0000
+date: 2026-12-09 18:30:00 +0100
 categories: [Direktører]
 tags: [Direktører, Taktik, Problemløsere, Rødbal, Godt at vide, Opsamlingsbal]
 image:

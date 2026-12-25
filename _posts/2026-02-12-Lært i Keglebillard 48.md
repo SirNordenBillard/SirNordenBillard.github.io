@@ -1,6 +1,6 @@
 ---
 title: "Lært i Keglebillard #48"
-date: 2026-12-02 18:30:00 +0000
+date: 2026-12-02 18:30:00 +0100
 categories: [Rødbal]
 tags: [Rødbal, Problemløsere]
 image:

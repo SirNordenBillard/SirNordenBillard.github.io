@@ -1,6 +1,6 @@
 ---
 title: "Lært i Keglebillard #47"
-date: 2026-11-25 18:30:00 +0000
+date: 2026-11-25 18:30:00 +0100
 categories: [Dobbeltspids]
 tags: [Dobbeltspids, Spidser, Problemløsere]
 image:
