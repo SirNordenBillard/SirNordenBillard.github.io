@@ -5,7 +5,7 @@ categories: [Nyhed, Video]
 tags: [Nyhed, Video, Højspids, Dobbelt højspids, Direktører, Dobbeltspids, Tværbal, Medløbstværbal, Opsamlingsbal, 1.-gangs spids, Spidser, Rødbal]
 image:
   path: /assets/img/miniature/LIK1-8-POVm.webp
-  alt: Se hvorddan dessinerne 1-8 fra "Lært i Keglebillard"-serien, spilles fra min synsvinkel.
+  alt: Se hvordan dessinerne 1-8 fra "Lært i Keglebillard"-serien, spilles fra min synsvinkel.
 ---
 Nu er tiden kommet til, at vi (igen) introducerer noget nyt! Gennem et langt stykke tid har jeg forsøgt at beskrive, hvordan en række dessiner spilles, ved hjælp af små korte videoer, illustrationer og tekst (og der er mange flere på vej). Det er min generelle overbevisning, at mange har stor glæde af det. Der er dog et lille segment, jeg tror især kunne have glæde af noget andet, nemlig dem, der lærer visuelt. For lad os være ærlige: Der er forskel på at se mig udføre stødet og så selv stå bag den røde med køen i hånden.
 

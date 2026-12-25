@@ -5,7 +5,7 @@ categories: [Nyhed, Video]
 tags: [Nyhed, Video, Rødbal, Medløbsspids, Underhåndsspids, 1.-gangs spids, Spidser, Problemløsere, Godt at vide, Tværbal, Rødbal]
 image:
   path: /assets/img/miniature/LIK9-16-POVm.webp
-  alt: Se hvorddan dessinerne 9-16 fra "Lært i Keglebillard"-serien, spilles fra min synsvinkel.
+  alt: Se hvordan dessinerne 9-16 fra "Lært i Keglebillard"-serien, spilles fra min synsvinkel.
 ---
 Goddag og god weekend derude, nu skal vi til det igen! Den første video, hvor I kunne se dessinerne 1-8 fra "Lært i Keglebillard"-serien fra min synsvinkel, ser ud til at være blevet modtaget rigtig varmt, og det er jeg meget glad for. Så i dag gentager vi succesen med de næste 8 dessiner i rækken: dessin 9 til 16 fra min "Lært i Keglebillard"-serie.
 
