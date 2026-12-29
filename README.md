@@ -15,6 +15,7 @@ Mit digitale arkiv og blog om keglebillard. Her samler jeg instruktioner, videoe
 ## Find mig her
 * [YouTube](https://www.youtube.com/@SirNordenBillard)
 * [Facebook](https://www.facebook.com/SirNordenBillard)
+* [Instagram](https://www.instagram.com/sirnordenbillard)
 
 ---
 
