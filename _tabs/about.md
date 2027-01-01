@@ -34,6 +34,9 @@ Her kan du se træningskampe, tips og opslag, der kan hjælpe dig med at blive e
   <a href="https://www.facebook.com/SirNordenBillard" target="_blank" class="btn btn-social-custom btn-social-fb">
     <i class="fab fa-facebook me-2"></i> Facebook
   </a>
+  <a href="https://www.instagram.com/sirnordenbillard" target="_blank" class="btn btn-social-custom btn-social-ig">
+    <i class="fab fa-instagram me-2"></i> Instagram
+  </a>
 </div>
 
 <style>
@@ -60,6 +63,11 @@ Her kan du se træningskampe, tips og opslag, der kan hjælpe dig med at blive e
     color: #0866ff !important;
   }
 
+  .btn-social-ig {
+    border-color: #833AB4!important;
+    color: #833AB4 !important;
+  }
+
 .btn-social-custom:hover {
     transform: translateY(-2px);
     box-shadow: 0 4px 8px rgba(0,0,0,0.1) !important;
@@ -72,5 +80,9 @@ Her kan du se træningskampe, tips og opslag, der kan hjælpe dig med at blive e
 
   .btn-social-fb:hover {
     background-color: rgba(8, 102, 255, 0.05) !important;
+  }
+
+  .btn-social-ig:hover {
+    background-color: rgba(131, 58, 180, 0.05) !important;
   }
 </style>
